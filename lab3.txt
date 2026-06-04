@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExportImportMemento.1>
+<VarMeta IMemento.internal.id="MPPTDCDC_guiVbus"/>
+<VarMeta IMemento.internal.id="MPPTDCDC_guiVpanel"/>
+<VarMeta IMemento.internal.id="MPPTDCDC_guiiL_Avg"/>
+<VarMeta IMemento.internal.id="MPPTDCDC_guivOut_inst"/>
+<VarMeta IMemento.internal.id="MPPTDCDC_incc1"/>
+<VarMeta IMemento.internal.id="MPPTDCDC_MPPT_ENABLE"/>
+<VarMeta IMemento.internal.id="MPPTDCDC_Run_MPPT"/>
+<VarMeta IMemento.internal.id="MPPTDCDC_Vpvref_Out"/>
+<VarMeta IMemento.internal.id="MPPTDCDC_boardFaultFlags"/>
+<VarMeta IMemento.internal.id="MPPTDCDC_clearPWMTrip"/>
+<VarMeta IMemento.internal.id="MPPTDCDC_iL_sensed_pu"/>
+<VarMeta IMemento.internal.id="MPPTDCDC_duty_A"/>
+<VarMeta IMemento.internal.id="MPPTDCDC_duty_B"/>
+<VarMeta IMemento.internal.id="MPPTDCDC_updateDuty"/>
+<VarMeta IMemento.internal.id="MPPTDCDC_idRef_pu"/>
+</ExportImportMemento.1>
